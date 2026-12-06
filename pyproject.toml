@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ReSTB"
+version = "0.1.0"
+description = "Real-space Symmetry-constrained Tight-Binding computation package"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Xi Liu", email = "xi.liu@u.nus.edu" },
+	 { name = "Xianqi Song", email="sxq@calypso.cn"},
+    { name = "Xizhi Fu", email="xfuam@connect.ust.hk" },
+    { name = "Junwei Liu", email = "liuj@ust.hk" }
+
+]
+dependencies = [
+    "numpy",
+    "sympy",
+    "scipy",
+    "matplotlib"
+]
+
+[project.scripts]
+# This section creates your command-line tools!
+# Format: "terminal-command = package.module:function"
+restb-init-conf-from-cif = "restb.cli:run_init_from_cif"
+restb-general = "restb.cli:run_general"
+restb-run-diag="restb.cli:run_diagonalization"
+restb-run-plot-band="restb.cli:run_plot_band"
+restb-run-2d-plot-trees="restb.cli:run_2d_plot_trees"
+all-trees="restb.cli:all_trees_main"
+[tool.setuptools.packages.find]
+# This tells the builder that your actual package code is inside 'py_src'
+where = ["py_src"]
