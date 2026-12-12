@@ -433,8 +433,9 @@ def parse_symmetry_metadata(file_path):
         key = parts[0]
         value = parts[1]
 
-        # Remove single quotes (') and double quotes (") from the value
-        clean_value = value.strip("'\"")
+        # Remove double quotes (") from the value
+        clean_value = value.strip("\"")
+
 
         # --- Standard Space Group ---
         if key == "_symmetry_space_group_name_H-M":
