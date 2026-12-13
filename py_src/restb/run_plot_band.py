@@ -171,6 +171,8 @@ def main():
     tick_locations = [all_distances[i] for i in valid_indices]
 
     plt.xticks(tick_locations, formatted_labels, fontsize=14)
+    # Hide both x and y tick labels (names/numbers)
+    # plt.tick_params(axis='both', labelbottom=False, labelleft=False)
 
     plt.xlim(all_distances[0], all_distances[-1])
     plt.ylim(args.ymin, args.ymax)

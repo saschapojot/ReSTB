@@ -579,4 +579,6 @@ def subroutine_get_Hk(current_dir,verbose=True):
 
     h, hop = load_hamiltonian_and_hopping_from_path(current_dir, verbose)
     Hk = substitute_hopping_parameters(h, hop, True)
+    # indices = [0, 4, 7, 9]
+    # return Hk.extract(indices,indices)
     return Hk
