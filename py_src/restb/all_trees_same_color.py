@@ -1,3 +1,25 @@
+#  ReSTB: A Real-space Symmetry-constrained Tight-Binding computational framework
+#  for magnetic and non-magnetic materials
+#
+#  Copyright (C) 2026 The ReSTB Developers:
+#    - Xi Liu      (https://orcid.org/0000-0001-5518-0246)
+#    - Xianqi Song (https://orcid.org/0000-0002-4758-5865)
+#    - Xizhi Fu    (https://orcid.org/0009-0002-9348-7745)
+#    - Junwei Liu  (https://orcid.org/0000-0001-8051-7349) <liuj@ust.hk>
+#  Department of Physics, Hong Kong University of Science and Technology (HKUST)
+#
+#  This program is free software: you can redistribute it and/or modify
+#  it under the terms of the GNU Affero General Public License as published
+#  by the Free Software Foundation, version 3 of the License.
+#
+#  This program is distributed in the hope that it will be useful,
+#  but WITHOUT ANY WARRANTY; without even the implied warranty of
+#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+#  GNU Affero General Public License for more details.
+#
+#  You should have received a copy of the GNU Affero General Public License
+#  along with this program. If not, see <https://www.gnu.org/licenses/>.
+
 import numpy as np
 import matplotlib.pyplot as plt
 import sys

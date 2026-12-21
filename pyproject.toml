@@ -5,15 +5,38 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ReSTB"
 version = "0.1.0"
-description = "Real-space Symmetry-constrained Tight-Binding computation package"
+description = "A Real-space Symmetry-constrained Tight-Binding computational framework for magnetic and non-magnetic materials"
 readme = "README.md"
 requires-python = ">=3.8"
+license = { file = "LICENSE" }
 authors = [
-    { name = "Xi Liu", email = "xi.liu@u.nus.edu" },
-	 { name = "Xianqi Song", email="sxq@calypso.cn"},
-    { name = "Xizhi Fu", email="xfuam@connect.ust.hk" },
-    { name = "Junwei Liu", email = "liuj@ust.hk" }
-
+    { name = "Xi Liu (HKUST, ORCID: 0000-0001-5518-0246)", email = "xi.liu@u.nus.edu" },
+    { name = "Xianqi Song (HKUST, ORCID: 0000-0002-4758-5865)", email = "sxq@calypso.cn" },
+    { name = "Xizhi Fu (HKUST, ORCID: 0009-0002-9348-7745)", email = "xfuam@connect.ust.hk" },
+    { name = "Junwei Liu (HKUST, ORCID: 0000-0001-8051-7349)", email = "liuj@ust.hk" }
+]
+maintainers = [
+    { name = "Xi Liu (HKUST, ORCID: 0000-0001-5518-0246)", email = "xi.liu@u.nus.edu" },
+    { name = "Xianqi Song (HKUST, ORCID: 0000-0002-4758-5865)", email = "sxq@calypso.cn" },
+    { name = "Junwei Liu (HKUST, ORCID: 0000-0001-8051-7349)", email = "liuj@ust.hk" }
+]
+keywords = [
+    "Full symmetry",
+    "Magnetic space group",
+    "Computational materials science",
+    "Tight-binding model",
+    "Real-space Hamiltonian"
+]
+classifiers = [
+    "License :: OSI Approved :: GNU Affero General Public License v3 (AGPLv3)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Intended Audience :: Science/Research"
 ]
 dependencies = [
     "numpy",
@@ -22,15 +45,20 @@ dependencies = [
     "matplotlib"
 ]
 
+[project.urls]
+Homepage = "https://github.com/saschapojot/ReSTB"
+Repository = "https://github.com/saschapojot/ReSTB"
+
 [project.scripts]
 # This section creates your command-line tools!
 # Format: "terminal-command = package.module:function"
 restb-init-conf-from-cif = "restb.cli:run_init_from_cif"
 restb-general = "restb.cli:run_general"
-restb-run-diag="restb.cli:run_diagonalization"
-restb-run-plot-band="restb.cli:run_plot_band"
-restb-run-2d-plot-trees="restb.cli:run_2d_plot_trees"
-all-trees="restb.cli:all_trees_main"
+restb-run-diag = "restb.cli:run_diagonalization"
+restb-run-plot-band = "restb.cli:run_plot_band"
+restb-run-2d-plot-trees = "restb.cli:run_2d_plot_trees"
+all-trees = "restb.cli:all_trees_main"
+
 [tool.setuptools.packages.find]
 # This tells the builder that your actual package code is inside 'py_src'
 where = ["py_src"]
